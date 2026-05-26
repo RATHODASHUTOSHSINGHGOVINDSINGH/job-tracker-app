@@ -11,6 +11,7 @@ import { AuthProvider } from "./Components/context/Authcontext";
 import { useJobs } from "./Components/context/JobContext";
 import { useNavigate } from "react-router";
 import { useParams } from "react-router";
+import DashboardPractice from "./Components/DashboardPractice";
 function App() {
    const JobFormWrapper = () => {
   const { _id } = useParams(); 
@@ -53,10 +54,11 @@ function App() {
 <Route path="/edit-job/:_id" element={<ProtectedRoutes><JobFormWrapper /></ProtectedRoutes>} />
         </Routes>
        <Footer/>
+
       </Router>
       </JobsProvider>
      </AuthProvider>
-  
+ 
  
   );
 }
